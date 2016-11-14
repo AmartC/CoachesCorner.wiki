@@ -7,7 +7,7 @@ Welcome to the Coach's Corner wiki!  Here you can find documentation on differen
 |Section|Title|
 |:---|:---|
 |0.0|[Overview](https://github.com/AmartC/CoachesCorner/wiki/0.0:-Overview)|
-|0.1|Applications|
+|0.1|[Applications](https://github.com/AmartC/CoachesCorner/wiki/0.1:-Applications)|
 |0.2|Contributors|
 |1.0|Create a Play|
 |1.1|Setting a Formation|
