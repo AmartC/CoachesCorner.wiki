@@ -11,7 +11,7 @@ Welcome to the Coach's Corner wiki!  Here you can find documentation on differen
 |0.2|[Contributors](https://github.com/AmartC/CoachesCorner/wiki/0.2:-Contributors)|
 |1.0|Create a Play|
 |1.1|Setting a Formation|
-|1.2|Add/Remove Frames|
+|1.2|Add or Remove Frames|
 |1.3|Save a Play|
 |2.0|Run a Play|
 |2.1|Load a Play|
