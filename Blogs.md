@@ -4,7 +4,7 @@ We are currently approaching our final week of development for Coach's Corner.  
 ***
 
 ## Week of September 19
-In our second week, our group decided to use Java 7 to code our application, Coach's Corner. We also decided that our coding style would follow the Google Java coding style though we have some minor changes to it such as placing the curly brace on the next line rather than on the same line. Our group also decided to use Github as our project management website, code repository and issue tracker upon getting approval from the instructor. We continued to work on our Inception presentation and now have an outline of our two user scenarios in addition to a draft of our vision statement. Additionally, in order to run our Java Applet, we will need to create an HTML file so we also plan to look into that as well.   
+In our second week, our group decided to use Java 7 to code our application, Coach's Corner. We also decided that our coding style would follow the Google Java coding style though we have some minor changes to it such as placing the curly brace on the next line rather than on the same line. Our group also decided to use Github as our project management website, code repository and issue tracker upon getting approval from the instructor. We continued to work on our Inception presentation and now have an outline of our two user scenarios in addition to a draft of our vision statement. Additionally, in order to run our Java Applet, we will need to create an HTML file and we plan to look into that as well.  
 ***
 
 ## Week of September 12:
