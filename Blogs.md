@@ -1,3 +1,7 @@
+## Week of November 28
+This week, we have been focusing on our Project transition paper and the Final presentation. Our presentation is on Monday, December 5 so we are now working on finalizing it.
+***
+
 ## Week of November 21
 On Monday, our Stakeholder Review #2 report was due on Monday. In addition, during class we gave a demo to everyone and got some feedback. This gave us some practice and we will use the feedback to improve our presentation during the final week. As we do not have class on Thursday because of Thanksgiving break and next Monday we have no class, our main focus now is to work on our final presentation and also focus on the project transition. 
 ***
